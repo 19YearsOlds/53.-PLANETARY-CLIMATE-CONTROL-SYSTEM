@@ -1,0 +1,24 @@
+atmosphere:
+  layers: 128
+  vertical_resolution: 0.1
+  time_step: 3600
+  spectral_resolution: T1279
+
+  ocean:
+  depth_layers: 50
+  horizontal_resolution: 0.25
+  mixed_layer_depth: 50
+
+geoengineering:
+  aerosol_injection:
+    so2_rate_max: 5e9
+    stratospheric_altitude: 20
+  marine_cloud_brightning:
+    salt_particles: 1e15
+  carbon_capture:
+    dac_capacity: 1e12
+
+control:
+  mpc_horizon: 365
+  rl_states: 128
+  rl_actions: 12
